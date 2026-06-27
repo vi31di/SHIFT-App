@@ -1,4 +1,4 @@
-# SHIFT App 🩺
+# SHIFT App 
 
 **AI-powered Surgical Readiness: Eliminating Errors, Saving Lives**
 
